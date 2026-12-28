@@ -10,3 +10,4 @@ average = total / 3
 print("Student:", name)
 print("Total marks:", total)
 print("Average marks:", average)
+print("I am learning Git and GitHub!")
