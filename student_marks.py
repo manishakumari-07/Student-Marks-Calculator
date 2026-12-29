@@ -33,14 +33,17 @@ else:
     if percentage >= 80:
         print("Grade A")
         print("Excellent performance!")
+
     elif percentage >= 60:
         print("Grade B")
         print("Good performance!")
+
     elif percentage >= 40:
         print("Grade C")
         print("Average performance!")
+
     else:
         print("Grade D")
-        print("need to improve performance!")
+        print("Need to improve performance!")
 
 print("I am learning Git and GitHub!")
